@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Dimension Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Project Dimension Tracker</h1>
+
+<!-- Project Form -->
+<form id="projectForm">
+  <input type="text" id="projectName" placeholder="Project Name" required>
+  <button type="submit">Save Project</button>
+</form>
+
+<!-- Component Form -->
+<h2>Add Component</h2>
+<form id="componentForm">
+  <input type="text" id="partName" placeholder="Part Name" required>
+  <input type="number" id="height" placeholder="Height" required>
+  <input type="number" id="width" placeholder="Width" required>
+  <input type="number" id="depth" placeholder="Depth" required>
+  <button type="submit">Add Component</button>
+</form>
+
+<!-- Components Table -->
+<h2>Current Components</h2>
+<table border="1" id="componentsTable">
+  <thead>
+    <tr><th>Part</th><th>Height</th><th>Width</th><th>Depth</th></tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<!-- View Saved Projects -->
+<h2>Saved Projects</h2>
+<select id="projectSelect">
+  <option value="">-- Select Project --</option>
+</select>
+<table border="1" id="savedComponentsTable">
+  <thead>
+    <tr><th>Part</th><th>Height</th><th>Width</th><th>Depth</th></tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
